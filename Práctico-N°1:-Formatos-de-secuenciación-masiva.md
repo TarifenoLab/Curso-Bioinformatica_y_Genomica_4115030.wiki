@@ -84,6 +84,9 @@ Ahora utilizaremos un programa llamado `Fastq-Screen` que permite realizar un pe
 > 2. Eran esperables los resultados obtenidos?
 >
 
-Una vez terminados los analisis realizaremos una exposición y discusión de resultados. Ojo que este práctico no tiene asociada la confección de un informe. 
+Una vez terminados los analisis realizaremos una exposición y discusión de resultados. De acuerdo a lo asignado por la profesora, debes poner los resultados que obtuviste en el siguiente ppt colaborativo: https://docs.google.com/presentation/d/1_Dqy7pErCbAufF3MLGMs0oiX0QHbsFEVRokxVdcNiIA/edit?usp=sharing
+
+
+Ojo que este práctico no tiene asociada la confección de un informe. 
 
 Saludos!
