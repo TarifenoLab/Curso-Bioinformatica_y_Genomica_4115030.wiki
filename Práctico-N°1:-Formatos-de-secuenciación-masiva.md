@@ -8,9 +8,9 @@ Los datos a utilizar corresponden a una secuenciación de tipo Paired-End con la
 
 Para obtener los datos, debes conectarte a la estación de cálculo de nuestro magister con la información de acceso que te será entregada por la profesora. 
 
-**¿Cómo me conecto a la estación?
+**¿Cómo me conecto a la estación?**
 
-*Abre un terminal y conectate utilizando el protocolo ssh
+* Abre un terminal y conectate utilizando el protocolo ssh
 `ssh user@152.74.15.46`
 
 Dirección: /home/Data_Magister
@@ -19,4 +19,4 @@ R1_subset.fastq
 
 R2_subset.fastq
 
-
+conda activate RNAseq
