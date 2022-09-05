@@ -42,16 +42,15 @@ R2_subset.fastq?
 
 ## Actividad 2. Manipulación de secuencias usando FASTX-toolkit
 
-Ahora empezaremos a trabajar con herramientas bioinformaticas desarrolladas para analizar datos NGS especificamente. Para esto, debemos activiar un ambiente conda en nuestra estacion de calculo. Para eso utiliza el siguiente comando:
+Ahora empezaremos a trabajar con herramientas bioinformaticas desarrolladas para analizar datos NGS especificamente. Para esto, debemos activiar un ambiente conda en nuestra estacion de calculo. Para eso, y como es primera vez que activaras un ambiente conda con esta cuenta, debes primero utilizar el siguiente comando:
+
+`conda init`
+
+Ahora, debes cerrar la terminarl y volver a conectarte de cero.
+
+Una vez conectad@ debes activar el ambiente con:
 
 `conda activate RNAseq`
-
->Si tienes algún error corriendo el comando de arriba es probable que necesites correr los siguientes comandos:
->
->`conda init`
->
->`conda run`
->
 
 En esta ocasión trabajaremos con un programa que permite realizar manejo de secuencias llamado `FASTX-toolkit`, tiene gran número de opciones de analisis las cuales debes descubrir durante este práctico. Desde acá en adelante, siempre que te mencione un programa debes irte al manual y revisar su funionamiento. La revisión y lectura amplia de los manuales te permitirán comprender el programa y aprender a usarlo.
 
