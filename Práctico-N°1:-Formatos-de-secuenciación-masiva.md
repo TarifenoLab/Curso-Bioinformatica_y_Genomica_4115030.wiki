@@ -26,7 +26,65 @@ Para obtener los datos, debes conectarte a la estación de cálculo de nuestro m
 
 
 
-## 
+## Actividad 1. Manejo de archivos utilizando Unix
 
+**Pista: Explora los archivos .fastq usando los comandos
+`more` y `less`**
 
-conda activate RNAseq
+> **Ejercicios**
+>
+> 1. Cuantas líneas de texto se asocian a un read en los archivos R1_subset.fastq y
+R2_subset.fastq?
+> 2. Encuentra el primero y el último read de cada archivo
+>
+> 3. ¿Qué información contiene cada línea en el archivo Fastq? Investiga ya que debes ser capaz de describirla claramente
+>
+
+## Actividad 2. Manipulación de secuencias usando FASTX-toolkit
+
+Ahora empezaremos a trabajar con herramientas bioinformaticas desarrolladas para analizar datos NGS especificamente. Para esto, debemos activiar un ambiente conda en nuestra estacion de calculo. Para eso utiliza el siguiente comando:
+
+`conda activate RNAseq`
+
+>Si tienes algún error corriendo el comando de arriba es probable que necesites correr los siguientes comandos:
+>
+>`conda init`
+>
+>`conda run`
+>
+
+En esta ocasión trabajaremos con un programa que permite realizar manejo de secuencias llamado `FASTX-toolkit`, tiene gran número de opciones de analisis las cuales debes descubrir durante este práctico. Desde acá en adelante, siempre que te mencione un programa debes irte al manual y revisar su funionamiento. La revisión y lectura amplia de los manuales te permitirán comprender el programa y aprender a usarlo.
+
+> **Ejercicios**
+>
+> 1. Convertir usando FASTX-toolkit los archivos fastq (Read1 y Read2) en fasta
+>
+> 2. Contar cuantas líneas contiene cada archivo original y cuantas contiene el nuevo
+archivo. **Pista: Googlea “count lines Unix” para hallar una forma de hacer esta parte del
+ejercicio** 
+>
+> 3. Del pto anterior: ¿Cuántos reads contiene cada archivo? ¿Coincide con lo que
+esperabas?
+> 
+> 4. Genere un gráfico de distribución de nucleótidos desde el archivo fastq
+>
+> 5. Modifique el nombre de los reads. Investigue qué opciones le entrega el programa
+como alternativas de nombre.
+>
+> 6. Cambie las T de sus secuencias a U (de DNA a RNA)
+>
+
+##Actividad 3. Determinación de origen de las secuencias
+
+Ahora utilizaremos un programa llamado `Fastq-Screen` que permite realizar un perfil de origend e las secuencias a traves de el mapeo rápido de los datos a diversos genomas de referencia.
+
+> **Ejercicios**
+>
+> 1. Correr FASTQ-screen sobre ambas secuencias
+>
+> 2. Eran esperables los resultados obtenidos?
+>
+
+Una vez terminados los analisis realizaremos una exposición y discusión de resultados. Ojo que este práctico no tiene asociada la confección de un informe. 
+
+Saludos!
