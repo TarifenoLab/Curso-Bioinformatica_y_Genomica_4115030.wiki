@@ -1,3 +1,5 @@
 [Home](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki)
 
 [Práctico N°1: Formatos de secuenciación masiva](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B01:-Formatos-de-secuenciaci%C3%B3n-masiva)
+
+[Practico N°2. Control de Calidad (QC) de secuencias](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Practico-N%C2%B02.-Control-de-Calidad-(QC)-de-secuencias)
