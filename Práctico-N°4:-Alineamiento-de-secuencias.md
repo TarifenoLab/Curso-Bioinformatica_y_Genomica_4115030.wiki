@@ -24,8 +24,8 @@ Las anotaciones serán obtenidas desde el sitio Ensembl (ensembl.org). Este es u
 *    Para descargar el gene set debes seleccionar el archivo GTF <br />
 
 
-> Ejercicio 1 
-> Explique detalladamente en que consiste un archivo GTF
+**Ejercicio 1 **
+* Explique detalladamente en que consiste un archivo GTF
 
 
 ### Descargar e instalar los programas
@@ -59,15 +59,17 @@ Revisa el manual de HiSat3 en la terminal a través de su documentación (usando
 
 **Ejercicio 2.**
 
-* En base a la información del manual, explica que parámetros se le están entregando en el siguiente script al programa para realizar el alineamiento:```
- 
-           tophat2 --GTF Danio_rerio.GRCz10.90.gtf \
+* En base a la información del manual, explica que parámetros se le están entregando en el siguiente script al programa para realizar el alineamiento:
+
+```
+           Hisat2 --GTF Danio_rerio.GRCz10.90.gtf \
            --transcriptome-index Danio_rerio.GRCz10.90 \
            -o "tophat_out" --no-novel-juncs \
            --transcriptome-only --no-coverage-search \
            Danio_rerio.GRCz10.dna.toplevel \
            R1_trimmed.fastq \
            R2_trimmed.fastq
+```
 
 * Modifica el comando incluido en el ejercicio anterior para realizar el alineamiento de nuestros reads pre-procesados. Cada set de datos se alinea por separado incluyendo read1 y read2 en cada cálculo.
 
