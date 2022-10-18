@@ -37,7 +37,7 @@ Los index para bowtie son una colección de archivos que terminan con .bt2 que c
 * Revisa la sección del manual de hitsat2 asociada a la construcción de index accediendo a través del siguiente [hisat2-build index](http://daehwankimlab.github.io/hisat2/manual/)
 
 
-* Los index se crean utilizando el siguiente comando base:
+* Los index se crean utilizando el siguiente comando base: <br />
 `hisat2-build [options]* <reference_in> <ht2_base>`
 
 En la estación ocupamos el nombre base: **Danio_rerio.GRCz11.dna.primary_assembly** <br />
@@ -49,8 +49,10 @@ Por último, recuerda que las anotaciones se encuentran en el siguiente director
 > GTF:  Danio_rerio.GRCz11.106.gtf <br />
 
 
-* Construcción de archivo de uniones
-python hisat2_extract_splice_sites.py genes.gtf > splicesites.txt
+* Construcción de archivo de uniones <br />
+python hisat2_extract_splice_sites.py genes.gtf > splicesites.txt <br />
+OJO: en este práctico el archivo de uniones se llama **Danio_rerio.GRCz11.106_splice_sites.txt**
+
 
 
 ## Alineamiento de secuencias pre-procesadas al genoma de zebrafish
