@@ -5,3 +5,5 @@
 [Practico N°2. Control de Calidad (QC) de secuencias](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Practico-N%C2%B02.-Control-de-Calidad-(QC)-de-secuencias)
 
 [Práctico N°3: Pre procesamiento de secuencias](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B03:-Pre-procesamiento-de-secuencias)
+
+[Práctico N°4: Alineamiento de secuencias](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B04:-Alineamiento-de-secuencias)
