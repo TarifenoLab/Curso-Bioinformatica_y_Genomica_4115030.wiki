@@ -25,7 +25,8 @@ Las anotaciones serán obtenidas desde el sitio Ensembl (ensembl.org). Este es u
 *    Para descargar el gene set debes seleccionar el archivo GTF <br />
 
 
-**Ejercicio 1 **
+**Ejercicio 1** <br />
+
 * Explique detalladamente en que consiste un archivo GTF
 
 
