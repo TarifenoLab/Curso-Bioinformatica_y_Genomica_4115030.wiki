@@ -55,7 +55,23 @@ Por último, recuerda que las anotaciones se encuentran en el siguiente director
 
 ## Alineamiento de secuencias pre-procesadas al genoma de zebrafish
 
+Revisa el manual de HiSat3 en la terminal a través de su documentación (usando la opcion -h) o en el siguiente link [manual HiSat2](http://daehwankimlab.github.io/hisat2/manual/)
 
+**Ejercicio 2.**
+
+* En base a la información del manual, explica que parámetros se le están entregando en el siguiente script al programa para realizar el alineamiento:```
+ 
+           tophat2 --GTF Danio_rerio.GRCz10.90.gtf \
+           --transcriptome-index Danio_rerio.GRCz10.90 \
+           -o "tophat_out" --no-novel-juncs \
+           --transcriptome-only --no-coverage-search \
+           Danio_rerio.GRCz10.dna.toplevel \
+           R1_trimmed.fastq \
+           R2_trimmed.fastq
+
+* Modifica el comando incluido en el ejercicio anterior para realizar el alineamiento de nuestros reads pre-procesados. Cada set de datos se alinea por separado incluyendo read1 y read2 en cada cálculo.
+
+* Explica los resultados del alineamiento en base al resumen que entrega el programa. Este resumen puedes encontrarlo en el archivo “Align_summary”. Genera una tabla comparativa con la información más importante. Además, explica a que corresponde cada uno de los archivos generados por HiSat2.
 
 
 
