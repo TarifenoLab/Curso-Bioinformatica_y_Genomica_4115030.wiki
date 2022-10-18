@@ -24,10 +24,11 @@ Las anotaciones serán obtenidas desde el sitio Ensembl (ensembl.org). Este es u
 *    Para descargar la anotacion del genoma de zebrafish debes seleccionar el archivo DNA (FASTA) que corresponda al "primary_assembly" <br />
 *    Para descargar el gene set debes seleccionar el archivo GTF <br />
 
-
-**Ejercicio 1** <br />
+```
+Ejercicio 1 <br />
 
 * Explique detalladamente en que consiste un archivo GTF
+```
 
 
 ### Construcción de los índex para Hisat2 y archivo de uniones
@@ -44,11 +45,11 @@ En la estación ocupamos el nombre base: **Danio_rerio.GRCz11.dna.primary_assemb
 OJO: Este es el nombre que deberás utilizar cuando llames los index en el comando de alineamiento de HiSat2 <br />
 
 Por último, recuerda que las anotaciones se encuentran en el siguiente directorio de nuestra estación de cálculo:
-> /home/Materiales_Magister/Annotation/
-> Genomico: Danio_rerio.GRCz11.dna.primary_assembly.fa
+> /home/Materiales_Magister/Annotation/ <br />
+> Genomico: Danio_rerio.GRCz11.dna.primary_assembly.fa <br />
 > GTF:  Danio_rerio.GRCz11.106.gtf <br />
-
-
+<br />
+<br />
 * Construcción de archivo de uniones <br />
 python hisat2_extract_splice_sites.py genes.gtf > splicesites.txt <br />
 OJO: en este práctico el archivo de uniones se llama **Danio_rerio.GRCz11.106_splice_sites.txt**
