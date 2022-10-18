@@ -24,8 +24,40 @@ Las anotaciones serán obtenidas desde el sitio Ensembl (ensembl.org). Este es u
 *    Para descargar el gene set debes seleccionar el archivo GTF <br />
 
 
-> **Ejercicio 1. ** <br />
+> Ejercicio 1 
 > Explique detalladamente en que consiste un archivo GTF
+
+
+### Descargar e instalar los programas
+
+HiSat2 es un alineador rápido que toma en cuenta las uniones de splicing, por lo que ha sido diseñado especialmente para analizar secuencias de RNA-sequencing. Es asistido por Bowtie2, otro programa alineador que le permite ser más rápido y se encarga de alinear los reads que no caen en uniones de splicing. Además, ambos programas requieren de Samtools que le permite manejar los archivos de mapeo en formato SAM o BAM. 
+
+Los programas mencionados anteriormente son ofrecidos como paquetes binarios que pueden ser descargados, descomprimidos y utilizados. Acá te dejo los links a los manuales para que revises de ellos, y te familiarices con su funcionamiento.
+
+
+### Construcción de los índex para Bowtie2 
+
+Los index para bowtie son una colección de archivos que terminan con .bt2 que contienen una representación compacta y estructurada de las secuencias FASTA. Estos index pueden ser utilizados por los alineadores Bowtie2 o Tophat para mapear secuencias al genoma de referencia.
+
+* Revisa la sección del manual de Bowtie2 asociada a la construcción de index accediendo a través del siguiente [link_index](https://bowtie-bio.sourceforge.net/bowtie2/manual.shtml#the-bowtie2-build-indexer)
+
+* Los index se crean utilizando el siguiente comando base:
+`bowtie2-build [options]* <reference_in> <bt2_base>`
+
+En la estación ocupamos el nombre base: **Danio_rerio.GRCz11.dna.primary_assembly** <br />
+OJO: Este es el nombre que deberás utilizar cuando llames los index en el comando de alineamiento de HiSat2 <br />
+
+Por último, recuerda que las anotaciones se encuentran en el siguiente directorio de nuestra estación de cálculo:
+> /home/Materiales_Magister/Annotation/
+> Genomico: Danio_rerio.GRCz11.dna.primary_assembly.fa
+> GTF:  Danio_rerio.GRCz11.106.gtf <br />
+
+
+## Alineamiento de secuencias pre-procesadas al genoma de zebrafish
+
+
+
+
 
 
 
