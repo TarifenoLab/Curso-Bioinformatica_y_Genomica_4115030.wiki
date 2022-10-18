@@ -24,16 +24,16 @@ Las anotaciones serán obtenidas desde el sitio Ensembl (ensembl.org). Este es u
 *    Para descargar la anotacion del genoma de zebrafish debes seleccionar el archivo DNA (FASTA) que corresponda al "primary_assembly" <br />
 *    Para descargar el gene set debes seleccionar el archivo GTF <br />
 
-```
-Ejercicio 1 <br />
 
-* Explique detalladamente en que consiste un archivo GTF
-```
+**Ejercicio 1** <br />
+
+* Explique detalladamente en que consiste un archivo GTF <br />
+<br />
 
 
 ### Construcción de los índex para Hisat2 y archivo de uniones
 
-Los index para bowtie son una colección de archivos que terminan con .bt2 que contienen una representación compacta y estructurada de las secuencias FASTA. Estos index pueden ser utilizados por los alineadores Bowtie2 o Tophat para mapear secuencias al genoma de referencia.
+Los index son una colección de archivos que terminan con .ht2 que contienen una representación compacta y estructurada de las secuencias FASTA y son utilizados para realizar el alineamiento. Para más información revisa [Acá](http://daehwankimlab.github.io/hisat2/main/)
 
 * Revisa la sección del manual de hitsat2 asociada a la construcción de index accediendo a través del siguiente [hisat2-build index](http://daehwankimlab.github.io/hisat2/manual/)
 
