@@ -76,7 +76,7 @@ hisat2 \
 
 * Modifica el comando incluido en el ejercicio anterior para realizar el alineamiento de nuestros reads pre-procesados. Cada set de datos se alinea por separado incluyendo read1 y read2 en cada cálculo.
 
-* Explica los resultados del alineamiento en base al resumen que entrega el programa. Este resumen puedes encontrarlo en el archivo “Align_summary”. Genera una tabla comparativa con la información más importante. Además, explica a que corresponde cada uno de los archivos generados por HiSat2.
+* Explica los resultados del alineamiento en base al resumen que entrega el programa, recuerda que debes guardarlo en un archivo de texto cuando corras el script utilizando "&>" ... Ejemplo:  $ hisat2 &> Reporte.txt
 
 
 
