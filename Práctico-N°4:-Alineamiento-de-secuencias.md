@@ -71,8 +71,7 @@ hisat2 \
 -2 R2_trimmed.fastq \
 -S mapped_reads.sam \
 -q --transcriptome-mapping-only \
---known-splicesite-infile splicesites.txt \
---transcriptome-mapping-only
+--known-splicesite-infile splicesites.txt 
 ```
 
 * Modifica el comando incluido en el ejercicio anterior para realizar el alineamiento de nuestros reads pre-procesados. Cada set de datos se alinea por separado incluyendo read1 y read2 en cada cálculo.
