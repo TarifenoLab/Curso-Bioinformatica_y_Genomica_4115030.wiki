@@ -4,8 +4,48 @@ El objetivo final de esta actividad es familiarizarse con las estadísticas de a
 
 ## Actividad 1. Análisis de estadísticas de alineamiento y control de calidad
 
-En esta actividad revisaremos las estadísticas de alineamiento que se pueden calcular en base a los archivos BAM que fueron creados por ´´´HiSat2´´´. 
+En esta actividad revisaremos las estadísticas de alineamiento que se pueden calcular en base a los archivos BAM que fueron creados por `HiSat2`. 
 
 ### A) Determinación de porcentaje de mapeo. 
 
-Si para el alineamiento utilizaste TopHat2, podrás encontrar un reporte de los resultados del alineamiento en uno de los archivos entregados por este programa (align_summary). Reportes similares pueden ser calculados para los archivos BAM usando una de las opciones del programa SamTools.
+Para esto, debes revisar el reporte de los resultados del alineamiento el cual fue guardado al momento de correr `HiSat2`. Reportes similares pueden ser calculados para los archivos BAM usando una de las opciones del programa SamTools.
+
+**Ejercicio 1**
+* Indique el número total de reads mapeados y el % de reads que no mapearon en base sus reportes
+* Obtenga un reporte de mapeo utilizando el programa Samtools.
+*    Revise el manual de Samtools la flagstats (http://www.htslib.org/doc/samtools.html)
+*    ¿Qué tipo de estadísticas entrega esta función?
+*    Incluya el reporte entregado por Samtools flagstats.
+*    ¿El porcentaje de mapeo era el esperado? Por qué?
+
+
+### Calculo de parámetros de calidad del alineamiento asociados a la naturaleza de la librería secuenciada.
+
+Para realizar este tipo de cálculos utilizaremos el programa RSeQC. Este programa nos permitirá evaluar los siguientes parámetros:  
+ 
+	a) evaluar 3’-5’ bias
+	b) saturación de uniones de splicing
+	c) PCR bias
+
+> Recuerda que para algunos cálculos es necesario ordenar por coordenadas e indexar el archivo BAM.
+
+Revisa la página y el [manual de RSeQC](http://rseqc.sourceforge.net/#use-pip-to-install-upgrade-rseqc-recommended) para encontrar más información con respecto a sus funciones. 
+
+En el cluster el programa ha sido previamente instalado. Para Instalar RSeQC, se recomienda utilizar pip:
+		` $ sudo pip install RSeQC `
+
+Chequea la instalación escribiendo en la consola:
+		` $ geneBody_coverage.py –h `
+
+Si la instalación resultó sin problemas, debería imprimirse la descripción de esta función (también te servirá para saber si esta instalado). 
+
+> Entre los inputs necesarios para realizar los cálculos con RSeQC, se requiere la anotación de los “gene models” en formato BED (12 columnas). Este archivo fue creado transformado la anotación gtf de la siguiente forma: 
+>
+> /usr/local/src/ExpressionAnalysis-ea-utils-10c2192/clipper/gtf2bed /home/Materiales_Magister/Annotation/Danio_rerio.GRCz11.106.gtf > Danio_rerio.GRCz11.106.bed <br\ >
+
+
+**Ejercicio 1**
+
+
+
+
