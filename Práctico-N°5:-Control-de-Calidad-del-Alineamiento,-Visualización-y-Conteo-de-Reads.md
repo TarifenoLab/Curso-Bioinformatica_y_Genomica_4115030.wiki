@@ -23,10 +23,9 @@ Para esto, debes revisar el reporte de los resultados del alineamiento el cual f
 
 Para realizar este tipo de cálculos utilizaremos el programa RSeQC. Este programa nos permitirá evaluar los siguientes parámetros:  
  
-	**a) evaluar 3’-5’ bias**
-	**b) saturación de uniones de splicing**
-	**c) PCR bias**
-
+**a) evaluar 3’-5’ bias**
+**b) saturación de uniones de splicing**
+**c) PCR bias**
 > Recuerda que para algunos cálculos es necesario ordenar por coordenadas e indexar el archivo BAM.
 
 Revisa la página y el [manual de RSeQC](http://rseqc.sourceforge.net/#use-pip-to-install-upgrade-rseqc-recommended) para encontrar más información con respecto a sus funciones. 
