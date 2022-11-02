@@ -54,8 +54,8 @@ Si la instalación resultó sin problemas, debería imprimirse la descripción d
 <br />
 
 **Ejercicio 2**
-* De los parámetros mencionados anteriormente:
-    a) ¿Qué funciones del programa RSeQC debemos utilizar?
+* De los parámetros mencionados anteriormente: <br />
+    a) ¿Qué funciones del programa RSeQC debemos utilizar? <br />
     b) Para cuales de estas funciones necesitamos ordenar o indexar los archivos BAM
 
 * Realice el cálculo de 3’-5’ bias, saturación de uniones de splicing y PCR bias. Incluya los gráficos generados para cada cálculo y explíquelos con sus palabras
