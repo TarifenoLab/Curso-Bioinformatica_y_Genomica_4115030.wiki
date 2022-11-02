@@ -27,15 +27,18 @@ Para realizar este tipo de cálculos utilizaremos el programa RSeQC. Este progra
 **b) saturación de uniones de splicing**<br />
 **c) PCR bias**<br />
 <br />
+
 > Recuerda que para algunos cálculos es necesario ordenar por coordenadas e indexar el archivo BAM.
+
 <br />
+
 Revisa la página y el [manual de RSeQC](http://rseqc.sourceforge.net/#use-pip-to-install-upgrade-rseqc-recommended) para encontrar más información con respecto a sus funciones. 
 <br />
 En el cluster el programa ha sido previamente instalado. Para Instalar RSeQC, se recomienda utilizar pip:
-		` $ sudo pip install RSeQC `
+    ` $ sudo pip install RSeQC `
 
 Chequea la instalación escribiendo en la consola:
-		` $ geneBody_coverage.py –h `
+    ` $ geneBody_coverage.py –h `
 
 Si la instalación resultó sin problemas, debería imprimirse la descripción de esta función (también te servirá para saber si esta instalado). 
 
