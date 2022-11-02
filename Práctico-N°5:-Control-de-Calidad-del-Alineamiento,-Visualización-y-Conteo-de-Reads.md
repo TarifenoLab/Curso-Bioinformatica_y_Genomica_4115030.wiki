@@ -34,10 +34,12 @@ Para realizar este tipo de cálculos utilizaremos el programa RSeQC. Este progra
 
 Revisa la página y el [manual de RSeQC](http://rseqc.sourceforge.net/#use-pip-to-install-upgrade-rseqc-recommended) para encontrar más información con respecto a sus funciones. 
 <br />
-En el cluster el programa ha sido previamente instalado. Para Instalar RSeQC, se recomienda utilizar pip:
+En el cluster el programa ha sido previamente instalado. Para Instalar RSeQC, se recomienda utilizar pip:<br />
+
     ` $ sudo pip install RSeQC `
 
-Chequea la instalación escribiendo en la consola:
+Chequea la instalación escribiendo en la consola: <br />
+
     ` $ geneBody_coverage.py –h `
 
 Si la instalación resultó sin problemas, debería imprimirse la descripción de esta función (también te servirá para saber si esta instalado). 
