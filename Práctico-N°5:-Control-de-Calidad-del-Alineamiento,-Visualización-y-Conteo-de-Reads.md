@@ -23,9 +23,9 @@ Para esto, debes revisar el reporte de los resultados del alineamiento el cual f
 
 Para realizar este tipo de cálculos utilizaremos el programa RSeQC. Este programa nos permitirá evaluar los siguientes parámetros:  
  
-	a) evaluar 3’-5’ bias
-	b) saturación de uniones de splicing
-	c) PCR bias
+	**a) evaluar 3’-5’ bias**
+	**b) saturación de uniones de splicing**
+	**c) PCR bias**
 
 > Recuerda que para algunos cálculos es necesario ordenar por coordenadas e indexar el archivo BAM.
 
@@ -41,10 +41,17 @@ Si la instalación resultó sin problemas, debería imprimirse la descripción d
 
 > Entre los inputs necesarios para realizar los cálculos con RSeQC, se requiere la anotación de los “gene models” en formato BED (12 columnas). Este archivo fue creado transformado la anotación gtf de la siguiente forma: 
 >
-> /usr/local/src/ExpressionAnalysis-ea-utils-10c2192/clipper/gtf2bed /home/Materiales_Magister/Annotation/Danio_rerio.GRCz11.106.gtf > Danio_rerio.GRCz11.106.bed <br\ >
+> /usr/local/src/ExpressionAnalysis-ea-utils-10c2192/clipper/gtf2bed /home/Materiales_Magister/Annotation/Danio_rerio.GRCz11.106.gtf > Danio_rerio.GRCz11.106.bed 
+<br />
+<br />
 
+**Ejercicio 2**
+* De los parámetros mencionados anteriormente:
+    a) ¿Qué funciones del programa RSeQC debemos utilizar?
+    b) Para cuales de estas funciones necesitamos ordenar o indexar los archivos BAM
 
-**Ejercicio 1**
+* Realice el cálculo de 3’-5’ bias, saturación de uniones de splicing y PCR bias. Incluya los gráficos generados para cada cálculo y explíquelos con sus palabras
+*    ¿Son esperables sus resultados? (discuta)
 
 
 
