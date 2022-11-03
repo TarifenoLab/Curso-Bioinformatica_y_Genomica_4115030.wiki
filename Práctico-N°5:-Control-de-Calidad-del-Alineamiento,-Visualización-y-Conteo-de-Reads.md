@@ -22,7 +22,7 @@ Carga el ambiente de conda utilizando el siguiente comando: <br />
 *    ¿El porcentaje de mapeo era el esperado? Por qué?
 
 
-### Calculo de parámetros de calidad del alineamiento asociados a la naturaleza de la librería secuenciada.
+### B) Calculo de parámetros de calidad del alineamiento asociados a la naturaleza de la librería secuenciada.
 
 Para realizar este tipo de cálculos utilizaremos el programa RSeQC. Este programa nos permitirá evaluar los siguientes parámetros:  
  
@@ -117,7 +117,7 @@ Un ejemplo de comando para estimar expresión es el siguiente:
 
 * Otro requisito es que los reads ordenados por nombre estén en formato .sam (esto hará mas rapido tu calculo)
 
-`samtools view –o mapped_sorted.sam mapped_sorted.bam ` 
+    `samtools view –o mapped_sorted.sam mapped_sorted.bam ` 
 
 
 *Ahora puedes correr htseq-count, para las siguientes opciones utiliza los valores: <br />
@@ -126,7 +126,7 @@ Un ejemplo de comando para estimar expresión es el siguiente:
 *   La anotacion en gtf esta en la carpeta de anotaciones! <br />
 <br />
 
-**Ejercicio 4**
+**Ejercicio 4** <br />
 Genera una tabla que contenga la información de expresión de todos los genes y todas las muestras utilizadas. Adjuntala como anexo a tu informe.
 <br />
 <br />
