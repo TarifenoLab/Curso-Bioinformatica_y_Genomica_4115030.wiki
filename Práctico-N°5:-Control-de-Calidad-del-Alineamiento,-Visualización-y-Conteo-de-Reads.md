@@ -88,4 +88,14 @@ Este es un programa con interfase grafica, Para utilizar este programa de visual
 * Para realizar la visualización del alineamiento, el primer paso es crear el genoma del organismo que estamos estudiando. 
 *    En el siguientelink se encuentra la información para realizar este paso:  [loadGenome](http://software.broadinstitute.org/software/igv/LoadGenome)
 
+* Una vez cargado el genoma debes cargar tus archivos de alineamiento para poder visualizarlos, recuerda que estos archivos debe estas indexados. Revisa en este link para más información: [IGVfileFormats](http://software.broadinstitute.org/software/igv/AlignmentData#fileformats)
+
+
+**Ejercicio 3**
+Visualiza con IGV un alineamiento de cada tipo celular (Alpha y Beta). 
+* Navega manualmente a través de los cromosoma y enfócate en un gen o región genómica que presente una buena cobertura. 
+* Colapsa el track del alineamiento y toma un snapshot. 
+* Indica el nombre del gen o los genes en los que te enfocaste
+* Incluye el snapshop indicando de manera esquemática cada uno de los tracks que se observan.
+
 
