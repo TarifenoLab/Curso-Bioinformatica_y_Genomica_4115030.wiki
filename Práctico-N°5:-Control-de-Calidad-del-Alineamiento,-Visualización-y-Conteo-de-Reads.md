@@ -9,6 +9,9 @@ En esta actividad revisaremos las estadísticas de alineamiento que se pueden ca
 ### A) Determinación de porcentaje de mapeo. 
 
 Para esto, debes revisar el reporte de los resultados del alineamiento el cual fue guardado al momento de correr `HiSat2`. Reportes similares pueden ser calculados para los archivos BAM usando una de las opciones del programa SamTools.
+<br />
+Carga el ambiente de conda utilizando el siguiente comando: <br />
+`conda activate samtools`
 
 **Ejercicio 1**
 * Indique el número total de reads mapeados y el % de reads que no mapearon en base sus reportes
@@ -45,7 +48,7 @@ Chequea la instalación escribiendo en la consola: <br />
 
     ` $ geneBody_coverage.py –h `
 
-Si la instalación resultó sin problemas, debería imprimirse la descripción de esta función (también te servirá para saber si esta instalado). 
+Si la instalación resultó sin problemas, debería imprimirse la descripción de esta función (también te servirá para saber si esta instalado). OJO: este programa esta instalado en (base), osea no esta dentro de ningun ambiente de conda.
 
 > Entre los inputs necesarios para realizar los cálculos con RSeQC, se requiere la anotación de los “gene models” en formato BED (12 columnas). Este archivo fue creado transformado la anotación gtf de la siguiente forma: 
 >
@@ -60,7 +63,29 @@ Si la instalación resultó sin problemas, debería imprimirse la descripción d
 
 * Realice el cálculo de 3’-5’ bias, saturación de uniones de splicing y PCR bias. Incluya los gráficos generados para cada cálculo y explíquelos con sus palabras
 *    ¿Son esperables sus resultados? (discuta)
+<br />
+<br />
+<br />
+
+## Actividad 2. Visualización de los alineamientos <br />
+<br />
+En esta actividad visualizaremos el alineamiento realizado por HiSat2 usando el programa Integrative Genomics Viewer (IGV). Este programa nos permite realizar una exploración interactiva de datos genómicos y transcriptómicos. 
+
+Revisa el manual de IGV que se encuentra en este [link](https://software.broadinstitute.org/software/igv/UserGuide)
+<br />
+
+IGV se encuentra instalado en nuestro cluster bajo un ambiente de conda. <br />
+Carga el ambiente de conda utilizando el siguiente comando: <br />
+`conda activate samtools`
+<br />
 
 
+Este es un programa con interfase grafica, Para utilizar este programa de visualización de manera remota debemos conectarnos al cluster utilizando X window system. 
+* Para esto debes conectarte al cluster nuevamente usando el sgte comando:
+    `ssh -X user@IP_cluster`
+* Para iniciar el programa debes llamarlo utilizando el comando `igv`
+* Si todo funcionó bien debería abrirse una ventana en tu computador local mostrando una interfaz gráfica para IGV
+* Para realizar la visualización del alineamiento, el primer paso es crear el genoma del organismo que estamos estudiando. 
+*    En el siguientelink se encuentra la información para realizar este paso:  [loadGenome](http://software.broadinstitute.org/software/igv/LoadGenome)
 
 
