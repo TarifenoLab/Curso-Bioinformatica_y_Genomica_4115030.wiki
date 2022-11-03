@@ -98,4 +98,40 @@ Visualiza con IGV un alineamiento de cada tipo celular (Alpha y Beta).
 * Indica el nombre del gen o los genes en los que te enfocaste
 * Incluye el snapshop indicando de manera esquemática cada uno de los tracks que se observan.
 
+## Actividad 3. Estimación de la expresión de genes
+
+En esta parte utilizaremos el programa HT-seq y en particular una de sus herramientas que se denomina htseq-count. Esta es una herramienta que nos permite “sobrelapar o cruzar” los archivos. bam (resultados de los alineamientos) con la anotación del genoma y de esta manera obtener el número de reads “sobrelapando” por gen de interés. Este número de reads corresponde a la expresión génica entregada a nivel de gen. Es importante poner atención en reads que solapen más de un gene o aquellos que se encuentren en intrones. La mayoría de las veces queremos excluir este tipo de reads de nuestro analisis!.  Para esto el programa usa diferentes “modos” para estimar la expresión.
+  
+* Revisa el manual de htseq-count y decide que parámetros utilizar para la estimación de la expresión génica: [ManualHTSeq](https://htseq.readthedocs.io/en/release_0.11.1/count.html)
+
+* Averigua sobre el resultado de los modos (Union, Intersection strict, o Intersection nonempty) para la estimación 
+
+* HTSeq se encuentra instalado en el ambiente de conda 
+    `conda activate htseq-count`
+
+Un ejemplo de comando para estimar expresión es el siguiente:
+
+* Un requisito para realizar este cálculo es que los reads mapeados se encuentren organizados por nombre y NO por coordenadas. De esta manera debes organizarlos por nombre utilizando samtools sort:
+
+    `samtools sort -n -o mapped_sorted.bam accepted_hits.bam `
+
+* Otro requisito es que los reads ordenados por nombre estén en formato .sam (esto hará mas rapido tu calculo)
+
+`samtools view –o mapped_sorted.sam mapped_sorted.bam ` 
+
+
+*Ahora puedes correr htseq-count, para las siguientes opciones utiliza los valores: <br />
+--stranded=no <br />
+--idattr=gene_id <br />
+*   La anotacion en gtf esta en la carpeta de anotaciones! <br />
+<br />
+
+**Ejercicio 4**
+Genera una tabla que contenga la información de expresión de todos los genes y todas las muestras utilizadas. Adjuntala como anexo a tu informe.
+<br />
+<br />
+<br />
+
+
+
 
