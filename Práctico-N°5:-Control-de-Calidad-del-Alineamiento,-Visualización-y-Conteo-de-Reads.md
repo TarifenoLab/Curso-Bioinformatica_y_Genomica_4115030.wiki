@@ -76,7 +76,7 @@ Revisa el manual de IGV que se encuentra en este [link](https://software.broadin
 
 IGV se encuentra instalado en nuestro cluster bajo un ambiente de conda. <br />
 Carga el ambiente de conda utilizando el siguiente comando: <br />
-`conda activate samtools`
+`conda activate igv`
 <br />
 
 
