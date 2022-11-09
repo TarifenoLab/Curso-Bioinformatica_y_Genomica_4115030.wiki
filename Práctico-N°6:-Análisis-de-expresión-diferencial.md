@@ -20,58 +20,61 @@ El paquete de R DESeq2 ha sido previamente instalado en el computador, sin embar
 
 Una vez en la consola de R debes cargar la librería “DESeq2” <br />
 
-`>  library( "DESeq2" ) <br />`
+`>  library( "DESeq2" ) ` <br />
 
 DESeq trabaja los datos en base al orden que se le asigne en un archivo denominado metadata. Este archivo contiene 3 columnas separadas por “Tab”, donde la primera columna corresponde al nombre de la muestra, la segunda columna al nombre del archivo y la tercera columna a la condición.  Debes incluir todas las muestras en este archivo de texto. Para cargarlo en R debes leerlo de la siguiente manera: <br />
 
 `>  metadata <- read.delim(file="metadata.txt", header=TRUE) `
 
-#Una vez cargado el archivo metadata, debemos generar un dataset de expresión que pueda ser reconocido por DESeq2. Esto se genera utilizando la función “DESeqDataSetFromHTSeqCount” de DESeq2. <br />
+Una vez cargado el archivo metadata, debemos generar un dataset de expresión que pueda ser reconocido por DESeq2. Esto se genera utilizando la función “DESeqDataSetFromHTSeqCount” de DESeq2. <br />
 
 `> ddsHTseq <-  DESeqDataSetFromHTSeqCount(metadata, "/directorio/a/archivos/.count/", design=~ Condition)`
 
-#Para la comparación debemos definir que muestra tomaremos como basal. Esto quiere decir cual ocuparemos como referencia de comparación. En el caso de tener dos set de datos donde uno sea el control y otro el tratamiento, lo más lógico es definir como basal la condición control. En nuestro caso como son dos tipos celulares podemos elegir cualquiera de los dos como basal. En el script de abajo se definió como basal a la condición beta. Esto quiere decir que los genes “Upregulados” serán aquellos mayormente expresados en células beta y los “Downregulados” serán aquellos mayormente expresados en células alfa. <br />
+Para la comparación debemos definir que muestra tomaremos como basal. Esto quiere decir cual ocuparemos como referencia de comparación. En el caso de tener dos set de datos donde uno sea el control y otro el tratamiento, lo más lógico es definir como basal la condición control. En nuestro caso como son dos tipos celulares podemos elegir cualquiera de los dos como basal. En el script de abajo se definió como basal a la condición beta. Esto quiere decir que los genes “Upregulados” serán aquellos mayormente expresados en células beta y los “Downregulados” serán aquellos mayormente expresados en células alfa. <br />
 
 `> ddsHTseq$Condition <- relevel(ddsHTseq$Condition, 'Beta')`
 
-#Ahora podemos realizar el test de expresión diferencial! Este cálculo puede tomar unos minutos, sigue el avance de tu cálculo leyendo los resultados que se imprimen en la consola
+Ahora podemos realizar el test de expresión diferencial! Este cálculo puede tomar unos minutos, sigue el avance de tu cálculo leyendo los resultados que se imprimen en la consola
 
 `> ddsHTseq <- DESeq(ddsHTseq)`
 
-#Visualiza los resultados del test de expresión diferencia (Nota: el valor de significancia (alpha) se encuentra por defecto seteado a menor o igual a 0.1) <br />
+Visualiza los resultados del test de expresión diferencia (Nota: el valor de significancia (alpha) se encuentra por defecto seteado a menor o igual a 0.1) <br />
+
 `> res <- results(ddsHTseq, cooksCutoff=FALSE )`
 
-#crea una tabla con los resultados  <br />
+
+Crea una tabla con los resultados  <br />
 
 `> write.table(res, file="DEtest.txt")`
 
-#Ordena los resultados en base al valor de p ajustado (FDR) <br />
+
+Ordena los resultados en base al valor de p ajustado (FDR) <br />
 
 `> resOrdered <- res[order(res$padj), ]`
 
 
-#crea una tabla con los resultados <br />
+Crea una tabla con los resultados <br />
 
 `> write.table(resOrdered, file="resOrdered.txt")`
 
-#Obtiene la cuenta normalizada y la cuenta sin normalizar y escríbelos en una tabla. <br />
 
-`> Normalized_count <- counts(ddsHTseq, normalized=TRUE)`
-`> write.table(Normalized_count, file="Normalized_count.txt")`
-`> raw_count <- counts(ddsHTseq, normalized=FALSE)`
-`> write.table(raw, file="raw_count.txt")`
+Obtiene la cuenta normalizada y la cuenta sin normalizar y escríbelos en una tabla. <br />
+
+`> Normalized_count <- counts(ddsHTseq, normalized=TRUE)` <br />
+`> write.table(Normalized_count, file="Normalized_count.txt")` <br />
+`> raw_count <- counts(ddsHTseq, normalized=FALSE)` <br />
+`> write.table(raw, file="raw_count.txt")` <br />
 
 
-#La normalización se realiza de acuerdo a un valor calculado que se denomina “size factor”. Si quieres conocerlo debes usar la función “sizeFactor”. <br />
+La normalización se realiza de acuerdo a un valor calculado que se denomina “size factor”. Si quieres conocerlo debes usar la función “sizeFactor”. <br />
 
 `> sizeFactors( ddsHTseq )`
 
+Para realizar una visualización global del análisis de expresión diferencial podemos graficar la media de expresión (MeanBase) y el ratio de expresión (Log2FC) en un gráfico denominado MAplot. <br />
 
-#Para realizar una visualización global del análisis de expresión diferencial podemos graficar la media de expresión (MeanBase) y el ratio de expresión (Log2FC) en un gráfico denominado MAplot. <br />
-
-`> pdf(file="plot_MAplot.pdf") #Crea un archive pdf para alojar el gráfico`
-`> plotMA(resOrdered, main='Beta_vs_Alpha', ylim=c(-15,15))`
-`> dev.off() #cierra el archivo pdf`
+`> pdf(file="plot_MAplot.pdf") #Crea un archive pdf para alojar el gráfico` <br />
+`> plotMA(resOrdered, main='Beta_vs_Alpha', ylim=c(-15,15))` <br />
+`> dev.off() #cierra el archivo pdf` <br />
 
 
 
