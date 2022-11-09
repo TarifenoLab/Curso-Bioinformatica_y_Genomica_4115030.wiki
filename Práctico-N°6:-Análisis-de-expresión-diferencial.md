@@ -17,9 +17,11 @@ El paquete de R DESeq2 ha sido previamente instalado en el computador, sin embar
 `> biocLite('DESeq2')`<br />
 
 <br />
-Un ejemplo de los scripts y metadata que veremos a continuación se encuentra en /home/Materiales_Magister/basics_scripts
+Un ejemplo de los scripts y metadata que veremos a continuación se encuentra en /home/Materiales_Magister/basics_scripts <br />
+
 
 <br />
+
 
 Una vez en la consola de R debes cargar la librería “DESeq2” <br />
 
