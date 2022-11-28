@@ -13,7 +13,8 @@ Realizaremos el ensamble utilizando el programa Trinity. Este programa se encuen
 En esta actividad utilizaremos el programa ‘Trinity’ que nos permite ensamblar el transcriptoma por medio de la combinación de 3 algoritmos; Inchworm, chrysalis y butterfly. 
 
 * Revise el manual de Trinity y construya un script que le permita realizar el ensamble utilizando sus datos pre-procesados. Debido a la limitación de recursos computacionales no exceda los requerimientos de –max_memory 10G
-
+ 
+* Trinity se encuentra en la PATH /usr/local/src/trinityrnaseq-v2.13.2/ <br />
 
 * Para correr Trinity hazlo como lo hemos hecho para otros programas: <br />
 
@@ -38,7 +39,7 @@ En esta actividad examinaremos la calidad del ensamble (.fasta) obtenido en la a
 Existen al menos 7 maneras de estimar calidad del ensamble, entre estas se encuentra: <br />
 1) Representación de los reads en el ensamble <br />
 2) N50 <br />
-3) ExN50 <br />
+3) ExN50 <br /> 
 Nota: en el calculo de ExN50 utiliza el modo de estimación de abundancia basado en alineamiento RSEM
 
 > Ejercicio 3. <br />
