@@ -12,4 +12,4 @@
 
 [Práctico N°6: Análisis de expresión diferencial](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B06:-An%C3%A1lisis-de-expresi%C3%B3n-diferencial)
 
-[Práctico N°7: Ensamble de novo de transcriptoma](https://usegalaxy.org/)
+[Práctico N°7: Ensamble de novo de transcriptoma](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B07:-Ensamble-de-novo-de-transcriptoma)
