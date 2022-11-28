@@ -11,3 +11,5 @@
 [Práctico N°5: Control de Calidad del Alineamiento, Visualización y Conteo de Reads](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B05:-Control-de-Calidad-del-Alineamiento,-Visualizaci%C3%B3n-y-Conteo-de-Reads)
 
 [Práctico N°6: Análisis de expresión diferencial](https://github.com/TarifenoLab/Curso-Bioinformatica_y_Genomica_4115030/wiki/Pr%C3%A1ctico-N%C2%B06:-An%C3%A1lisis-de-expresi%C3%B3n-diferencial)
+
+[Práctico N°7: Ensamble de novo de transcriptoma](https://usegalaxy.org/)
