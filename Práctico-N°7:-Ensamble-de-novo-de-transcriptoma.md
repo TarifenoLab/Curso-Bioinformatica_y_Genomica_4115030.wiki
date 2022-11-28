@@ -42,8 +42,8 @@ Existen al menos 7 maneras de estimar calidad del ensamble, entre estas se encue
 Nota: en el calculo de ExN50 utiliza el modo de estimación de abundancia basado en alineamiento RSEM
 
 > Ejercicio 3. 
-> a)	Revise el siguiente link y realice el cálculo de las tres métricas. https://github.com/trinityrnaseq/trinityrnaseq/wiki/Transcriptome-Assembly-Quality-Assessment
-> b) Incluya los scripts utilizados y resultados obtenidos. 
-> c) Explique sus resultados y concluya con base a estos de la calidad de su ensamble.
+> a)	Revise el siguiente link y realice el cálculo de las tres métricas. https://github.com/trinityrnaseq/trinityrnaseq/wiki/Transcriptome-Assembly-Quality-Assessment <br />
+> b) Incluya los scripts utilizados y resultados obtenidos. <br />
+> c) Explique sus resultados y concluya con base a estos de la calidad de su ensamble. <br />
 
 
