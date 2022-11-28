@@ -27,9 +27,9 @@ En esta actividad utilizaremos el programa ‘Trinity’ que nos permite ensambl
 
 `Recuerda que para realizar ensamble de novo se requiere que los datos sean pre-procesados de manera rigurosa. En una situacion real, el pre-procesamiento de los datos debe ser perfecto o cercano a eso`
 
-> Ejercicio 2. 
-> a) Incluya el script utilizado y la explicación de cada parámetro.
-> b) Indique el número de contigs obtenidos, genes e isoformas.
+> Ejercicio 2. <br />
+> a) Incluya el script utilizado y la explicación de cada parámetro. <br />
+> b) Indique el número de contigs obtenidos, genes e isoformas. <br />
 
 ## Actividad 2. Estimación de la calidad del ensamble <br />
 
