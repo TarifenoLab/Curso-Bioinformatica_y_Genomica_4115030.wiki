@@ -53,7 +53,7 @@ Para familiarizarte con este programa realiza las siguientes actividades:
 
 Para generar un reporte de calidad de nuestras secuencias, solo se debe proveer el nombre de cada archivo separado por un espacio como argumento: `fastqc [Opciones] Input1 Input2`
 
-Como resultado de este análisis se generará, en el directorio especificado, los archivos de salida. Entre estos se genera un reporte global fastqc_report.html por cada read. Para poder explorar el reporte, **debe copiar los resultados obtenidos en tu computador** y luego, abrir el archivo revisa los parámetros que se encuentran en el costado izquierdo del menú para analizar una a una las estadísticas de calidad entregadas por este análisis. Revisa la documentación para cada módulo de FastQC en el siguiente [Links_documentación_FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)
+Como resultado de este análisis se generará, en el directorio especificado, los archivos de salida. Entre estos se genera un reporte global fastqc_report.html por cada archivo. Para poder explorar el reporte, **debe copiar los resultados obtenidos en tu computador** y luego, abrir el archivo revisa los parámetros que se encuentran en el costado izquierdo del menú para analizar una a una las estadísticas de calidad entregadas por este análisis. Revisa la documentación para cada módulo de FastQC en el siguiente [Links_documentación_FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/)
 
 
 > 
