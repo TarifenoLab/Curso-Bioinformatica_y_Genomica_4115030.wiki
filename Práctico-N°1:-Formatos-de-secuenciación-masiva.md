@@ -69,7 +69,7 @@ R2_subset.fastq?
 >
 >1. ¿Qué nombre tiene el primer y ultimo read en cada archivo
 >
-> 4. Indiqué el número de cluster y coordenada del primer y último fragmento secuenciado en sus datos.
+> 4. Indiqué el tile y coordenadas del cluster del primer y último fragmento secuenciado en sus datos.
 >
 <br />
 
