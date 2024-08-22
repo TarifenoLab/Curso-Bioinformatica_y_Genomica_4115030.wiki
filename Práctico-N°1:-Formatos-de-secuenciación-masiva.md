@@ -3,7 +3,7 @@ El objetivo de este práctico es **familiarizarse como el formato FASTQ y manipu
 Las secuencias que utilizaremos en este práctico corresponden a un “subset” de datos provenientes de muestras **incognita**. A continuación te dejo las instrucciones para obtener los datos.
 
 ### Nota
-Una vez terminados los analisis realizaremos una exposición y discusión de resultados. De acuerdo a lo asignado por la profesora, debes poner los resultados que obtuviste en el siguiente ppt colaborativo: https://docs.google.com/presentation/d/18ho_HJ_wmoEzKhGuTxDMhUtiMFDbQq5XR5a6GGBKjJk/edit?usp=sharing
+Una vez terminados los analisis realizaremos una exposición y discusión de resultados. De acuerdo a lo asignado por la profesora, debes poner los resultados que obtuviste en el siguiente ppt colaborativo: https://docs.google.com/presentation/d/1xt2Lgjs9ycn4vFp-ioqiDWBkdIvfsjET1bOXeaOuLLg/edit?usp=sharing
 
 **Ojo que este práctico no tiene asociada la confección de un informe.** 
 
