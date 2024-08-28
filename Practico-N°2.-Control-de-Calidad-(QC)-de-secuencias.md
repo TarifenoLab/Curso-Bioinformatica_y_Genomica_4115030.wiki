@@ -6,7 +6,7 @@ En este práctico se utilizará un subset de datos correspondientes a dos tipos 
 El **_objetivo final_** de esta actividad es realizar un informe de la calidad de los datos procesados y proponer una serie de modificaciones en los reads para mejorar/corregir su calidad global.
 
 Las actividades realizadas desde hoy serán incluidas en un solo informe asociado al módulo de RNA-seq. Los resultados serán discutidos en clase utilizando el ppt colaborativo que encontrarán en el siguiente Link: <br />
-[PPT colaborativo](https://docs.google.com/presentation/d/1nNd4RTcy1wSee3PY0VwUlYPGoDfEnJHsfu8PxsbWI9M/edit?usp=sharing)
+[PPT colaborativo](https://docs.google.com/presentation/d/1MHL3N8V4S7amSoAlNC3wo0_cMoCgJkYEf6PqwatC4h4/edit?usp=sharing)
 
 ## ANTES DE EMPEZAR
 
