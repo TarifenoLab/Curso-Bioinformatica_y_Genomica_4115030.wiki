@@ -30,6 +30,8 @@ Para familiarizarte con este programa revisa su descripción y documentación en
 >
 > Basado en la documentación del software Cutadapt, y combinando con la lista de modificaciones que confeccionaste en el práctico anterior, genera tu script para modificar el set de datos (realiza esta acción para cada read). 
 > _Pista: Si identificas presencia de adaptadores en tus secuencias buscar las secuencias de estos adaptadores e incorporarlas en tu script_<br />
+> _Acá de dejo una pagina web como insumo para que conozcas las secuencias de los adaptadores de casi todos los protocolos existentes de preparacion de librerias [TeichLab](https://github.com/Teichlab/scg_lib_structs)_<br />
+
 
 Para correr CutAdapt debes emplear el siguiente orden de uso: <br />
 
