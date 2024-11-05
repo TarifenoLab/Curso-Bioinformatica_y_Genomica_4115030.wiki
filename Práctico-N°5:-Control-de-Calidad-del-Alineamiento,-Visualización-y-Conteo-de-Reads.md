@@ -115,11 +115,6 @@ Un ejemplo de comando para estimar expresión es el siguiente:
 
     `samtools sort -n -o mapped_sorted.bam accepted_hits.bam `
 
-* Otro requisito es que los reads ordenados por nombre estén en formato .sam (esto hará mas rapido tu calculo)
-
-    `samtools view –o mapped_sorted.sam mapped_sorted.bam ` 
-
-
 *Ahora puedes correr htseq-count, para las siguientes opciones utiliza los valores: <br />
 --stranded=no <br />
 --idattr=gene_id <br />
