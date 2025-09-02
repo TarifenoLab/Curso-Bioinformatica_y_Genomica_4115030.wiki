@@ -16,7 +16,7 @@ Los datos a utilizar corresponden a una secuenciación de tipo Paired-End con la
 
 ###  Instrucciones de conexión a la estación de cálculo
 
-Como ya debes saber, nuestro programa tiene una estación de calculo dedicada a docencia que te servirá para pilotear un analisis con un subset de datos reales. La estación se encuentra alojada en el departamento de bioquímica y biología molecular, por ende, trabajaremos de manera remota con ella.
+Como ya debes saber, nuestro programa tiene una estación de cálculo dedicada a docencia que te servirá para pilotear un análisis con un subset de datos reales. La estación se encuentra alojada en el departamento de bioquímica y biología molecular, por ende, trabajaremos de manera remota con ella.
 
 Para obtener los datos, debes conectarte a la estación con la información de acceso que sigue. 
 
@@ -24,7 +24,7 @@ Para obtener los datos, debes conectarte a la estación con la información de a
 
 Para que puedas acceder, he creado una cuenta para ti. Salvo que te lo indique, tu usuario de conexión se compone de la primera letra de tu nombre y tu primer apellido completo. 
 
-_Ejemplo: si te llamas Alanina Tarisal entonces tu usuario será **atarisal** (todo en minúscula)._
+_Ejemplo: si te llamas Alanina Tarisal entonces tu usuario será **atarisal** (todo en minúscula y sin caracteres especiales ñ=n)._
 
 El password o contraseña de conexión es lo mismo que tu usuario. 
  <br />
@@ -36,20 +36,20 @@ El password o contraseña de conexión es lo mismo que tu usuario.
 
     `ssh user@152.74.15.46`
 
-* Dirrección a los datos: "/home/Materiales_Magister/Data"
+* Dirrección a los datos: "/home/Materiales_Curso"
 * Crea una carpeta para copiar los datos que utilizaremos en las distintas etapas del curso. \
    `mkdir Data` \
    `cd Data` #ingresa a la carpeta  <br />
 
-* Muevete por consola hasta la carpeta indicada arriba y copia a tu directorio llamado Data los siguientes 2 archivos. Estos son un subset de secuencias fastq
+* Muévete por consola hasta la carpeta indicada arriba y copia a tu directorio llamado Data los siguientes 2 archivos. Estos son un subset de secuencias fastq
 
     R1_subset.fastq
 
     R2_subset.fastq
 
-    **Nota: Utiliza el comando `cp` para realizar la copia de los archivos
+    **Nota: Utiliza el comando `cp` para realizar la copia de los archivos.
 
-
+    **Nota2: Jamás trabajes directamente sobre los datos en la carpeta Materiales_Curso, arriegas sobreescribirlos y atrasar el trabajos de tus compañer@s
 
 
 
@@ -75,7 +75,7 @@ R2_subset.fastq?
 
 ## Actividad 2. Manipulación de secuencias usando FASTX-toolkit
 
-Ahora empezaremos a trabajar con herramientas bioinformaticas desarrolladas para analizar datos NGS especificamente. 
+Ahora empezaremos a trabajar con herramientas bioinformáticas desarrolladas para analizar datos NGS específicamente. 
 
 **!!INFO IMPORTANTE¡¡**
 La mayoría de los programas que utilizaremos se encuentran instalados bajo un ambiente conda, para acceder a ellos debes activar el ambiente. Fastx-toolkit se encuentra en un ambiente llamado “RNAseq” para activarlo debes escribir los siguientes comandos en tu terminal (que se encuentra conectada a la estación de cálculo).
@@ -90,7 +90,7 @@ Una vez conectad@ debes activar el ambiente con:
 
 `conda activate RNAseq`
 
-Si el ambienta a sido activado correctamente, entonces tu terminal mostrará el nombre del ambiente entre paréntesis.
+Si el ambiente ha sido activado correctamente, entonces tu terminal mostrará el nombre del ambiente entre paréntesis.
 
 Para cerrar el ambiente, una vez que hayas terminado de trabajar o necesites desconectar debes utilizar el siguiente comando:
 
@@ -98,13 +98,13 @@ Para cerrar el ambiente, una vez que hayas terminado de trabajar o necesites des
 
 
 
-En esta ocasión trabajaremos con un programa que permite realizar manejo de secuencias llamado `FASTX-toolkit`, tiene gran número de opciones de analisis las cuales debes descubrir durante este práctico. Desde acá en adelante, siempre que te mencione un programa debes irte al manual y revisar su funcionamiento. La revisión y lectura amplia de los manuales te permitirán comprender el programa y aprender a usarlo.
+En esta ocasión trabajaremos con un programa que permite realizar manejo de secuencias llamado `FASTX-toolkit`, tiene un gran número de opciones de análisis las cuales debes descubrir durante este práctico. Desde acá en adelante, siempre que te mencione un programa debes irte al manual y revisar su funcionamiento. La revisión y lectura amplia de los manuales te permitirán comprender el programa y aprender a usarlo.
 
 > **Ejercicios**
 >
 > 1. Convertir usando FASTX-toolkit los archivos fastq (Read1 y Read2) en fasta
 >
-> 2. Contar cuantas líneas contiene cada archivo original y cuantas contiene el nuevo
+> 2. Contar cuántas líneas contiene cada archivo original y cuántas contiene el nuevo
 archivo. **Pista: Googlea “count lines Unix” para hallar una forma de hacer esta parte del
 ejercicio** 
 >
@@ -121,11 +121,11 @@ como alternativas de nombre.
 
 ## Actividad 3. Determinación de origen de las secuencias
 
-Ahora utilizaremos un programa llamado `Fastq-Screen` que permite realizar un perfil de origen de las secuencias (osea, saber desde que organismo provienen las secuencias) a traves de el mapeo rápido de los datos a diversos genomas de referencia. Ojo, que a este nivel tambien puedes obtener información sobre contaminación de la muestra con otro organismo.
+Ahora utilizaremos un programa llamado `Fastq-Screen` que permite realizar un perfil de origen de las secuencias (osea, saber desde que organismo provienen las secuencias) a través del mapeo rápido de los datos a diversos genomas de referencia. Ojo, que a este nivel también puedes obtener información sobre contaminación de la muestra con otro organismo.
 
 **Pistas**
 * Revise la documentación del programa Fastq-Screen (https://stevenwingett.github.io/FastQ-Screen/)
-* No te preocupes por el archivo de configuración, este ya esta listo y con los genomas de referencia cargados. 
+* No te preocupes por el archivo de configuración, este ya está listo y con los genomas de referencia cargados. 
 * Este análisis puede tomar un rato, por esta razón, averigua como correr el análisis, lanzalo (revisa la instrucción de abajo antes de hacerlo) y luego revisa la documentación para darle sentido a tus resultados.
 
 
@@ -143,4 +143,4 @@ Ahora utilizaremos un programa llamado `Fastq-Screen` que permite realizar un pe
 > 4. Analiza los resultados en tu computador. ¿Qué origen biológico tienen tus datos? ¿A qué refiere cada categoría en el gráfico?
 >
 
-No olvides plantear tus consultas en la seccion de discusión...Saludos!
+No olvides plantear tus consultas en la sección de discusión...Saludos!
