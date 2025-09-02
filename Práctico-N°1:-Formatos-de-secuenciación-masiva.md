@@ -82,7 +82,7 @@ La mayoría de los programas que utilizaremos se encuentran instalados bajo un a
 
 Para empezar, y como es primera vez que activaras un ambiente conda con esta cuenta, debes primero utilizar el siguiente comando:
 
-`conda init`
+`/usr/local/miniconda3/bin/conda init`
 
 Ahora, debes cerrar la terminal y **volver a conectarte de cero**.
 
