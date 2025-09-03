@@ -1,7 +1,7 @@
 # INTRODUCCIÓN
 
-En este práctico realizaremos el análisis de secuencias obtenidas desde un experimento de RNA-sequencing. El estudio de donde se obtuvieron las secuencias se enfoca en identificar genes expresados específicamente en los diferentes tipos celulares del páncreas en el modelo animal pez cebra. El set de datos se encuentra disponible en el repositorio European Nucleotide Archive (ENA) proyecto número PRJEB10140. Sin emabrgo ustedes podrán encontrarlo en el directorio `/home/Materiales_Magister/Data` de nuestra estación de calculo.
-En este práctico se utilizará un subset de datos correspondientes a dos tipos celulares; células alfa (productoras de la hormona glucagón) y células beta (productoras de la hormona insulina). Utilizaremos tres replicas por cada tipo celular, por lo que esta vez analizaremos 6 set de datos del tipo **Paired-End**.
+En este práctico realizaremos el análisis de secuencias obtenidas desde un experimento de RNA-sequencing. El estudio de donde se obtuvieron las secuencias se enfoca en identificar genes expresados específicamente en los diferentes tipos celulares del páncreas en el modelo animal pez cebra. El set de datos se encuentra disponible en el repositorio Gene Expression Omnibus (GEO) proyecto número GSE149081. Sin embargo, ustedes podrán encontrarlo en el directorio `/home/Materiales_Curso/Data_RNAseq` de nuestra estación de cómputo.
+En este práctico se utilizará un subset de datos correspondientes a celulas pancreaticas endocrinas provenientes de animales wild-type y mutantes para el factor de transcripción Pax6b. Utilizaremos tres réplicas por cada tipo celular, por lo que esta vez analizaremos 6 sets de datos del tipo **Paired-End**.
 
 El **_objetivo final_** de esta actividad es realizar un informe de la calidad de los datos procesados y proponer una serie de modificaciones en los reads para mejorar/corregir su calidad global.
 
@@ -14,18 +14,18 @@ Copia los siguientes datos sin procesar que encontrarás en el directorio `/home
 
 Los datos a copiar son:
 
-> Alpha1_sub_R1.fastq <br />
-> Alpha1_sub_R2.fastq <br />
-> Alpha2_sub_R1.fastq <br />
-> Alpha2_sub_R2.fastq <br />
-> Alpha3_sub_R1.fastq <br />
-> Alpha3_sub_R2.fastq <br />
-> Beta1_sub_R1.fastq <br />
-> Beta1_sub_R2.fastq <br />
-> Beta2_sub_R1.fastq <br />
-> Beta2_sub_R2.fastq <br />
-> Beta3_sub_R1.fastq <br />
-> Beta3_sub_R2.fastq <br />
+> MUT1-Pax6b_R1_subset.fastq.gz <br />
+> MUT1-Pax6b_R2_subset.fastq.gz <br />
+> MUT2-Pax6b_R1_subset.fastq.gz <br />
+> MUT2-Pax6b_R2_subset.fastq.gz <br />
+> MUT3-Pax6b_R1_subset.fastq.gz <br />
+> MUT3-Pax6b_R2_subset.fastq.gz <br />
+> WT1_Pax6_R1_subset.fastq.gz <br />
+> WT1_Pax6_R2_subset.fastq.gz <br />
+> WT2_Pax6b_R1_subset.fastq.gz <br />
+> WT2_Pax6b_R2_subset.fastq.gz <br />
+> WT3_Pax6b_R1_subset.fastq.gz <br />
+> WT3_Pax6b_R2_subset.fastq.gz <br />
 
 
 ## Actividad 1. Estimación del origen de secuencia
@@ -34,7 +34,7 @@ Para evaluar que las nuestras secuencias salidas fresquitas del secuenciador no 
 
 >
 > **Ejercicio** <br />
-> Realiza el analisis con FASTQ_Screen y de acuerdo a los resultados obtenidos discute si existe presencia de contaminantes en la muestra. <br />
+> Realiza el análisis con FASTQ_Screen y de acuerdo con los resultados obtenidos discute si existe presencia de contaminantes en la muestra. <br />
 >
 
 ## Actividad 2. Estimación general de la calidad de las secuencias (QC)
