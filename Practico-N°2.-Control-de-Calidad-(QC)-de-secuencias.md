@@ -10,7 +10,7 @@ Las actividades realizadas desde hoy serán incluidas en un solo informe asociad
 
 ## ANTES DE EMPEZAR
 
-Copia los siguientes datos sin procesar que encontrarás en el directorio `/home/Materiales_Magister/Data`
+Copia los siguientes datos sin procesar que encontrarás en el directorio `/home/Materiales_Curso/Data_RNAseq`
 
 Los datos a copiar son:
 
