@@ -92,7 +92,7 @@ Este es un programa con interfase grafica, Para utilizar este programa de visual
 
 
 **Ejercicio 3**
-Visualiza con IGV un alineamiento de cada tipo celular (Alpha y Beta). 
+Visualiza con IGV un alineamiento de cada condición analizada. 
 * Navega manualmente a través de los cromosoma y enfócate en un gen o región genómica que presente una buena cobertura. 
 * Colapsa el track del alineamiento y toma un snapshot. 
 * Indica el nombre del gen o los genes en los que te enfocaste
