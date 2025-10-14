@@ -73,7 +73,7 @@ hisat2 \
 -1 R1_trimmed.fastq \
 -2 R2_trimmed.fastq \
 -S mapped_reads.sam \
--q --transcriptome-mapping-only \
+-q \
 --known-splicesite-infile splicesites.txt 
 ```
 
