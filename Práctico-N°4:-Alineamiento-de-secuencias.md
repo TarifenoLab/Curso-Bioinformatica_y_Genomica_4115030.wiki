@@ -47,14 +47,15 @@ En la estación ocupamos el nombre base: **Danio_rerio.GRCz11.dna.primary_assemb
 OJO: Este es el nombre que deberás utilizar cuando llames los index en el comando de alineamiento de HiSat2 <br />
 
 Por último, recuerda que las anotaciones se encuentran en el siguiente directorio de nuestra estación de cálculo:
-> /home/Materiales_Magister/Annotation/ <br />
-> Genomico: Danio_rerio.GRCz11.dna.primary_assembly.fa <br />
-> GTF:  Danio_rerio.GRCz11.106.gtf <br />
+> /home/Materiales_Curso/Anotaciones/Danio_rerio_114 <br />
+> Genomico: Danio_rerio.GRCz11.dna.toplevel.fa <br />
+> GTF:  Danio_rerio.GRCz11.114.gtf <br />
+> Nombre Base Index: Danio_rerio.GRCz11.dna.toplevel <br />
 <br />
 <br />
 * Construcción de archivo de uniones <br />
 python hisat2_extract_splice_sites.py genes.gtf > splicesites.txt <br />
-OJO: en este práctico el archivo de uniones se llama **Danio_rerio.GRCz11.106_splice_sites.txt**
+OJO: en este práctico el archivo de uniones se llama **Danio_rerio.GRCz11.114.ss**
 
 
 
