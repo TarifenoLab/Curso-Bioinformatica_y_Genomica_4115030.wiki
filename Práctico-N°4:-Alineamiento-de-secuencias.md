@@ -18,6 +18,7 @@ Para realizar este analisis debemos:
 **Esto pasos ya fueron realizados**, por ende todo esta listo en nuestra estación de calculo, sin embargo te dejo la descripción de cada paso para que aprendas como configurar de cero tu setting (y no mueras en el intento cuando debas hacerlo sol@ 😛)
 
 >
+>**NO HAGAS LOS SIGUIENTES PASOS DE ESTE COMENTARIO, SON SÓLO PARA TU INFORMACIÓN**
 >### Descargar las anotaciones de nuestro organismo en estudio
 >
 >Las anotaciones serán obtenidas desde el sitio Ensembl (ensembl.org). Este es un proyecto manejado por el instituto europeo de bioinformática (EBI) que tiene como objetivo completar, manejar y ayudar a la visualización de los genomas anotados para vertebrados e invertebrados. Desde esta página se pueden descargar tanto los genomas completos como secuencias de genes específicos, variantes de splicing, secuencias de proteínas, y mucho más!!!.
