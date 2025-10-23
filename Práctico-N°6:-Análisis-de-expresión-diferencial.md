@@ -12,9 +12,20 @@ El paquete de R DESeq2 ha sido previamente instalado en el computador, sin embar
 * Inicia R <br />
     `R`
 
+* Debes instalar Bioconductor con un comando parecido al que dejo abajo. OJO: que este puede cambiar entre un año y otro, ya que las versiones se van actualizando. Entonces, es siempre seguro que revises la pagina de bioconductor para saber cmo instalarlo sin errores: https://www.bioconductor.org/install/ <br />
+
+```r
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+
+BiocManager::install(version = "3.21")
+```
+<br />
+
+
 * Instala DESeq2 (es probable que falten otros paquetes requeridos por DESeq2, pero se instalarán solos en el proceso)
-`> source("http://bioconductor.org/biocLite.R")` <br />
-`> biocLite('DESeq2')`<br />
+
+`> BiocManager::install("DESeq2")`<br />
 
 <br />
 Un ejemplo de los scripts y metadata que veremos a continuación se encuentra en /home/Materiales_Magister/basics_scripts <br />
