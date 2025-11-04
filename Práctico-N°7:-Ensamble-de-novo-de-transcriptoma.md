@@ -14,7 +14,7 @@ En esta actividad utilizaremos el programa ‘Trinity’ que nos permite ensambl
 
 * Revise el manual de Trinity y construya un script que le permita realizar el ensamble utilizando sus datos pre-procesados. Debido a la limitación de recursos computacionales no exceda los requerimientos de –max_memory 10G
  
-* Trinity se encuentra en la PATH /usr/local/src/trinityrnaseq-v2.13.2/ <br />
+* Trinity se encuentra instalado bajo el ambiente conda "trinity" <br />
 
 * Para correr Trinity hazlo como lo hemos hecho para otros programas: <br />
 
