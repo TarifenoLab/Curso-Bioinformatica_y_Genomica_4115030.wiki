@@ -20,9 +20,9 @@ En esta actividad utilizaremos el programa ‘Trinity’ que nos permite ensambl
 
 1. Generar un script bash <br />
 2. Hacer el script ejecutable <br />
-3. Lanzarlo usando nohup y NO TE OLVIDES de general el archivo .log (esto te permitirá que el script siga corriendo luego de cerrar la sección) Ej. nohup ./my_script.sh > my_script.log & <br />
+3. Lanzarlo usando nohup y NO TE OLVIDES de generar el archivo .log (esto te permitirá que el script siga corriendo después de cerrar la sesión). Ej. nohup ./my_script.sh > my_script.log & <br />
 
-* Con respecto a los datos, trataremos todas las replicas como una sola muestra. Esto quiere decir que entregaremos como input las 3 réplicas. Esto se realiza listando los archivos de cada read (para las opciones --left y --right) separados por comas. <br />
+* Con respecto a los datos, trataremos todas las réplicas como una sola muestra. Esto quiere decir que entregaremos como input las 3 réplicas. Esto se realiza listando los archivos de cada read (para las opciones --left y --right) separados por comas. <br />
 
 * Con respecto al tipo de librería, estas son **unstranded** <br />
 
