@@ -1,4 +1,5 @@
-Bienvenidos al Curso-Bioinformatica_y_Genomica_4115030!
+Bienvenidos al Curso Bioinformática para las asignaturas 4115030 y 4251004!
+
 
 En esta página encontrarán las instrucciones para cada uno de los prácticos, los ejercicios a realizar y la información sobre los informes a confeccionar. 
 
