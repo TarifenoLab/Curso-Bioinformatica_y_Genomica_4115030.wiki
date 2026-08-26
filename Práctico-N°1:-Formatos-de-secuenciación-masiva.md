@@ -39,7 +39,8 @@ Para obtener los datos, debes conectarte a la estación con la información de a
 
     R2_subset.fastq
 
-    **Nota: Utiliza el comando `cp` para realizar la copia de los archivos.
+    **Nota: Utiliza el comando `cp` para realizar la copia de los archivos. Puedes revisar el siguiente link para saber más de como copiar archivos: https://www.ibm.com/docs/en/aix/7.2.0?topic=files-copying-cp-command
+
 
     **Nota2: Jamás trabajes directamente sobre los datos en la carpeta Materiales_Curso, arriegas sobreescribirlos y atrasar el trabajos de tus compañer@s
 
