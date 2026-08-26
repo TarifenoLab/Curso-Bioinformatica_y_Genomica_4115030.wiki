@@ -18,15 +18,7 @@ Los datos a utilizar corresponden a una secuenciación de tipo Paired-End con la
 
 Como ya debes saber, nuestro programa tiene una estación de cálculo dedicada a docencia que te servirá para pilotear un análisis con un subset de datos reales. La estación se encuentra alojada en el departamento de bioquímica y biología molecular, por ende, trabajaremos de manera remota con ella.
 
-Para obtener los datos, debes conectarte a la estación con la información de acceso que sigue. 
-
-**Datos de conexión**
-
-Para que puedas acceder, he creado una cuenta para ti. Salvo que te lo indique, tu usuario de conexión se compone de la primera letra de tu nombre y tu primer apellido completo. 
-
-_Ejemplo: si te llamas Alanina Tarisal entonces tu usuario será **atarisal** (todo en minúscula y sin caracteres especiales ñ=n)._
-
-El password o contraseña de conexión es lo mismo que tu usuario. 
+Para obtener los datos, debes conectarte a la estación con la información de acceso se te envió por correo. 
  <br />
  <br />
 
